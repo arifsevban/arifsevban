@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="100" viewBox="0 0 860 100" fill="none">
+  <defs>
+    <linearGradient id="bg-stack-dark" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10141c"/>
+      <stop offset="100%" stop-color="#0a0d12"/>
+    </linearGradient>
+    <radialGradient id="glow-stack-dark" cx="50%" cy="0%" r="55%">
+      <stop offset="0%" stop-color="rgba(139,92,246,0.12)"/>
+      <stop offset="100%" stop-color="rgba(139,92,246,0.12)" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip-stack-dark">
+      <rect x="0.5" y="0.5" width="859" height="99" rx="14"/>
+    </clipPath>
+    
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, Menlo, monospace; }
+    
+  </style>
+  <g clip-path="url(#clip-stack-dark)">
+    <rect x="0.5" y="0.5" width="859" height="99" rx="14" fill="url(#bg-stack-dark)"/>
+    <rect x="0" y="0" width="860" height="100" fill="url(#glow-stack-dark)"/>
+    <line x1="14" y1="1.2" x2="846" y2="1.2" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="99" rx="14" stroke="#212833" stroke-width="1"/>
+
+  <text x="32" y="32" class="mono" font-size="10" font-weight="600" letter-spacing="1.2" fill="#5c6674">MOBILE &amp; CROSS-PLATFORM</text>
+  <text x="32" y="56" class="sans" font-size="13" font-weight="600" fill="#f0f4f8">Flutter · Kotlin Multiplatform</text>
+  <text x="32" y="76" class="sans" font-size="12" fill="#8b949e">Compose · Google Play IAP &amp; Ads</text>
+
+  <line x1="288" y1="22" x2="288" y2="78" stroke="#1b212b" stroke-width="1"/>
+
+  <text x="314" y="32" class="mono" font-size="10" font-weight="600" letter-spacing="1.2" fill="#5c6674">WEB &amp; EDGE BACKEND</text>
+  <text x="314" y="56" class="sans" font-size="13" font-weight="600" fill="#f0f4f8">TypeScript · React · Cloudflare</text>
+  <text x="314" y="76" class="sans" font-size="12" fill="#8b949e">Workers · Durable Objects · Supabase</text>
+
+  <line x1="576" y1="22" x2="576" y2="78" stroke="#1b212b" stroke-width="1"/>
+
+  <text x="602" y="32" class="mono" font-size="10" font-weight="600" letter-spacing="1.2" fill="#5c6674">SYSTEMS &amp; APPLIED AI</text>
+  <text x="602" y="56" class="sans" font-size="13" font-weight="600" fill="#f0f4f8">Rust · Slint · Win32 · ONNX</text>
+  <text x="602" y="76" class="sans" font-size="12" fill="#8b949e">C# · C++ · AI &amp; ML Double Major</text>
+
+</svg>

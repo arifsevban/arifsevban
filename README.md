@@ -1,40 +1,39 @@
-# Arif Sevban KIRIT
+<p align="center">
+  <a href="https://riestudio.com.tr">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+      <img alt="Arif Sevban KIRIT — RieStudio" src="./assets/hero-dark.svg" width="99.2%">
+    </picture>
+  </a>
+</p>
 
-Information Systems & Technologies undergraduate pursuing a double major in **Artificial Intelligence & Machine Learning**. Founder & developer at **[RieStudio](https://riestudio.com.tr)**, building and shipping production mobile apps, real-time backends, and desktop utilities.
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.kelimevs.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/kelimevs-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/kelimevs-light.svg">
+      <img alt="KelimeVS — Flagship Real-Time Multiplayer Word Game" src="./assets/kelimevs-dark.svg" width="99.2%">
+    </picture>
+  </a>
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/arifsevban/kisayolluk"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/kisayolluk-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/kisayolluk-light.svg"><img alt="kisayolluk — Rust Radial Menu" src="./assets/kisayolluk-dark.svg" width="49%"></picture></a>&nbsp;&nbsp;<a href="https://github.com/RieStudio/Devtoo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/devtoo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/devtoo-light.svg"><img alt="Devtoo — Developer Creative Studio" src="./assets/devtoo-dark.svg" width="49%"></picture></a>
+</p>
 
-### Featured Products & Projects
+<p align="center">
+  <a href="https://play.google.com/store/apps/developer?id=RieStudio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mobile-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/mobile-light.svg"><img alt="Planca and Ganot on Google Play" src="./assets/mobile-dark.svg" width="49%"></picture></a>&nbsp;&nbsp;<a href="https://github.com/arifsevban?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/opensource-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/opensource-light.svg"><img alt="Open Source Contributions and Labs" src="./assets/opensource-dark.svg" width="49%"></picture></a>
+</p>
 
-| Project | Stack | Highlights |
-|---|---|---|
-| **[KelimeVS](https://play.google.com/store/apps/details?id=com.kelimevs.app)** *(Closed Source — Google Play)* | Flutter · TypeScript · Cloudflare Workers · Durable Objects (SQLite) | Real-time multiplayer Turkish word duel game with custom matchmaking, Google Play IAP & refund verification, bot simulation, and 300+ client/server automated tests. |
-| **[kisayolluk](https://github.com/arifsevban/kisayolluk)** | Rust · Slint UI · Win32 API · ONNX (`tract-onnx`) | Lightweight Windows 10/11 radial file menu triggered via middle-click, featuring DPI-aware UI and on-demand local AI background removal. |
-| **[Devtoo](https://github.com/RieStudio/Devtoo)** | React 19 · TypeScript · Vite · Oxlint | Web studio for mobile app and game developers (device mockup editor, app icon resizer, and store banner maker) with TR/EN localization. |
-| **[Planca](https://github.com/RieStudio/Planca)** *(Google Play)* | Kotlin Multiplatform · Compose Multiplatform | Minimalist offline-first task manager with customizable home-screen widgets and zero external data collection. |
-| **[Ganot](https://github.com/RieStudio/Ganot)** *(Google Play)* | Kotlin · Compose Multiplatform | Academic planner for university students: GPA calculation, attendance tracking, exam calendar, and focus tools. |
-| **[arrowpuck](https://github.com/arifsevban/arrowpuck)** | Vanilla JavaScript · Rollup · TypeScript `.d.ts` | Zero-dependency interactive slingshot archery micro-widget for web pages. |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+    <img alt="Tech Stack" src="./assets/stack-dark.svg" width="99.2%">
+  </picture>
+</p>
 
----
-
-### Selected Open-Source Contributions
-
-- **[orkunisitmak/nashi-app#453](https://github.com/orkunisitmak/nashi-app/pull/453)** — Prevented Windows data loss on same-directory file moves.
-- **[yusufipk/dikte#154](https://github.com/yusufipk/dikte/pull/154)** — Handled malformed provider JSON and guaranteed worker failure signals.
-- **[omergulcicek/gitscout#357](https://github.com/omergulcicek/gitscout/pull/357)** — Patched `cross-spawn` dependency vulnerability via override.
-
----
-
-### Tech Stack
-
-- **Mobile & Cross-Platform:** Flutter (Dart), Kotlin Multiplatform, Jetpack Compose
-- **Web & Backend:** TypeScript, JavaScript, React, Vite, Cloudflare Workers, Durable Objects, Firebase, Supabase
-- **Systems & Applied AI:** Rust, Slint, Win32 API, ONNX (`tract-onnx`), C#, C++
-
----
-
-### Links
-
-- Website: [riestudio.com.tr](https://riestudio.com.tr)
-- Google Play: [RieStudio](https://play.google.com/store/apps/developer?id=RieStudio)
-- LinkedIn: [Arif Sevban KIRIT](https://www.linkedin.com/in/arif-sevban-k-0bb815396/)
+<p align="center">
+  <a href="https://riestudio.com.tr"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-web-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-web-light.svg"><img alt="riestudio.com.tr" src="./assets/link-web-dark.svg" width="24%"></picture></a>&nbsp;&nbsp;<a href="https://play.google.com/store/apps/developer?id=RieStudio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-play-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-play-light.svg"><img alt="Google Play" src="./assets/link-play-dark.svg" width="24%"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/arif-sevban-k-0bb815396/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg"><img alt="LinkedIn" src="./assets/link-linkedin-dark.svg" width="24%"></picture></a>&nbsp;&nbsp;<a href="https://github.com/RieStudio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-org-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/link-org-light.svg"><img alt="RieStudio Organization" src="./assets/link-org-dark.svg" width="24%"></picture></a>
+</p>

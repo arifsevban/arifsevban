@@ -19,6 +19,8 @@ Information Systems & Technologies undergraduate pursuing a double major in **Ar
 
 ### Selected Open-Source Contributions
 
+- **[TedDriggs/darling#452](https://github.com/TedDriggs/darling/pull/452)** — Updated CI workflows (`actions/checkout` v7) and streamlined macOS test matrix.
+- **[norifm/nori#927](https://github.com/norifm/nori/pull/927)** — Fixed truncated SOCKS5 `CONNECT` replies silently succeeding during proxy handshake.
 - **[orkunisitmak/nashi-app#453](https://github.com/orkunisitmak/nashi-app/pull/453)** — Prevented Windows data loss on same-directory file moves.
 - **[yusufipk/dikte#154](https://github.com/yusufipk/dikte/pull/154)** — Handled malformed provider JSON and guaranteed worker failure signals.
 - **[omergulcicek/gitscout#357](https://github.com/omergulcicek/gitscout/pull/357)** — Patched `cross-spawn` dependency vulnerability via override.

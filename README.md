@@ -9,7 +9,7 @@ Information Systems & Technologies undergraduate pursuing a double major in **Ar
 | Project | Stack | Highlights |
 |---|---|---|
 | **[KelimeVS](https://play.google.com/store/apps/details?id=com.kelimevs.app)** *(Closed Source — Google Play)* | Flutter · TypeScript · Cloudflare Workers · Durable Objects (SQLite) | Real-time multiplayer Turkish word duel game with custom matchmaking, Google Play IAP & refund verification, bot simulation, and 300+ client/server automated tests. |
-| **[pixeltoken](https://github.com/arifsevban/pixeltoken)** | Rust · CLI · MCP · ViT Tokenizers | Single-binary vision LLM token optimizer with ViT tile-aligned resizing, smart dead-border cropping, benchmarking, and a stdio MCP server for Claude, OpenAI, Gemini, and Qwen-VL. |
+| **[pixeltoken](https://github.com/arifsevban/pixeltoken)** | Rust · HTTP Proxy (`axum`) · CLI · MCP | Transparent local API proxy, CLI, and stdio MCP server that cuts Claude Opus 5.6 and GPT-6.3 Astra vision token costs while preserving 1:1 computer-use click coordinates. |
 | **[kisayolluk](https://github.com/arifsevban/kisayolluk)** | Rust · Slint UI · Win32 API · ONNX (`tract-onnx`) | Lightweight Windows 10/11 radial file menu triggered via middle-click, featuring DPI-aware UI and on-demand local AI background removal. |
 | **[Devtoo](https://github.com/RieStudio/Devtoo)** | React 19 · TypeScript · Vite · Oxlint | Web studio for mobile app and game developers (device mockup editor, app icon resizer, and store banner maker) with TR/EN localization. |
 | **[Planca](https://github.com/RieStudio/Planca)** *(Google Play)* | Kotlin Multiplatform · Compose Multiplatform | Minimalist offline-first task manager with customizable home-screen widgets and zero external data collection. |
